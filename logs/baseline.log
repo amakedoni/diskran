@@ -1,0 +1,115 @@
+2026-11-27 23:19:34 MSK
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Linux 7.0.14-linuxkit aarch64
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+GNU gprof (GNU Binutils for Ubuntu) 2.42
+valgrind-3.22.0
+time (GNU Time) UNKNOWN
+Python 3.12.3
+mkdir -p "/tmp/lab1/bin"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror original/main.c original/rbtree.c -o "/tmp/lab1/bin/original"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror original/contest.c -o "/tmp/lab1/bin/original-contest"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror -DORIGINAL -Ioriginal tests/invariants.c original/rbtree.c -o "/tmp/lab1/bin/invariants-original"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror -pg original/main.c original/rbtree.c -o "/tmp/lab1/bin/original-prof"
+/tmp/lab1/data/1000.in: 1000 operations, seed 2026
+/tmp/lab1/data/10000.in: 10000 operations, seed 2026
+/tmp/lab1/data/100000.in: 100000 operations, seed 2026
+/tmp/lab1/data/1000000.in: 1000000 operations, seed 2026
+c5537aff03db610a3c3ac0295e52822502a7b204a9aa1fbd88a26e87592ee5d0  /tmp/lab1/data/1000.in
+cda3cc02003a48145169277a75af47943e4f1e7dac077c6dde9a3fb634248853  /tmp/lab1/data/10000.in
+f8cef46f60fa5eedc5947b4167ca7c46870e5763908c8e7f8cdf13bd5aff508c  /tmp/lab1/data/100000.in
+e2a3a6a43ae6e24e80661e234e8de3d3a2e7d7152eb1ddc451930391e01e4698  /tmp/lab1/data/1000000.in
+Tree invariants OK after 20000 operations; sizeof(Node) = 296
+/tmp/lab1/bin/original: 62 boundary and file operations OK
+/tmp/lab1/bin/original-contest: 62 boundary and file operations OK
+/tmp/lab1/bin/original: 1000 Python reference answers match
+/tmp/lab1/bin/original-contest: 1000 Python reference answers match
+/tmp/lab1/bin/original: 10000 Python reference answers match
+/tmp/lab1/bin/original-contest: 10000 Python reference answers match
+/tmp/lab1/bin/original: 100000 Python reference answers match
+/tmp/lab1/bin/original-contest: 100000 Python reference answers match
+/tmp/lab1/bin/original: 1000000 Python reference answers match
+/tmp/lab1/bin/original-contest: 1000000 Python reference answers match
+	Command being timed: "bin/original"
+	User time (seconds): 0.87
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 149800
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37181
+	Voluntary context switches: 1
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ns/call  ns/call  name    
+ 57.89      0.22     0.22   625211   351.88   387.62  insert
+ 15.79      0.28     0.06                             _init
+ 10.53      0.32     0.04  1000006    40.00    40.00  lower
+  7.89      0.35     0.03 11837738     2.53     2.53  balance
+  5.26      0.37     0.02   110920   180.31   235.09  erase
+  2.63      0.38     0.01   374789    26.68    26.68  search
+  0.00      0.38     0.00   625211     0.00   389.70  add
+  0.00      0.38     0.00   110920     0.00   237.63  removeKey
+  0.00      0.38     0.00        1     0.00   240.00  clear
+==69== Memcheck, a memory error detector
+==69== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==69== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==69== Command: bin/original
+==69== 
+==69== 
+==69== HEAP SUMMARY:
+==69==     in use at exit: 0 bytes in 0 blocks
+==69==   total heap usage: 514 allocs, 514 frees, 159,744 bytes allocated
+==69== 
+==69== All heap blocks were freed -- no leaks are possible
+==69== 
+==69== For lists of detected and suppressed errors, rerun with: -s
+==69== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==78== Memcheck, a memory error detector
+==78== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==78== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==78== Command: bin/missing-original
+==78== 
+==78== Invalid read of size 8
+==78==    at 0x10941C: removeKey (rbtree.c:143)
+==78==    by 0x108B17: main (missing.c:5)
+==78==  Address 0x118 is not stack'd, malloc'd or (recently) free'd
+==78== 
+==78== 
+==78== Process terminating with default action of signal 11 (SIGSEGV)
+==78==  Access not within mapped region at address 0x118
+==78==    at 0x10941C: removeKey (rbtree.c:143)
+==78==    by 0x108B17: main (missing.c:5)
+==78==  If you believe this happened as a result of a stack
+==78==  overflow in your program's main thread (unlikely but
+==78==  possible), you can try to increase the size of the
+==78==  main thread stack using the --main-stacksize= flag.
+==78==  The main thread stack size used in this run was 8388608.
+==78== 
+==78== HEAP SUMMARY:
+==78==     in use at exit: 0 bytes in 0 blocks
+==78==   total heap usage: 0 allocs, 0 frees, 0 bytes allocated
+==78== 
+==78== All heap blocks were freed -- no leaks are possible
+==78== 
+==78== For lists of detected and suppressed errors, rerun with: -s
+==78== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+bash: line 33:    78 Segmentation fault      valgrind --error-exitcode=99 bin/missing-original
+Original removeKey(NULL, "missing") exit status: 139
+2026-11-27 23:19:40 MSK

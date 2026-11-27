@@ -1,0 +1,50 @@
+2026-11-27 23:21:29 MSK
+mkdir -p "/tmp/lab1/bin"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror original/main.c original/rbtree.c -o "/tmp/lab1/bin/original"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror original/contest.c -o "/tmp/lab1/bin/original-contest"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror main.c rbtree.c -o "/tmp/lab1/bin/dictionary"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror contest.c -o "/tmp/lab1/bin/contest"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror -DORIGINAL -Ioriginal tests/invariants.c original/rbtree.c -o "/tmp/lab1/bin/invariants-original"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror -I. tests/invariants.c rbtree.c -o "/tmp/lab1/bin/invariants"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror -pg original/main.c original/rbtree.c -o "/tmp/lab1/bin/original-prof"
+gcc -std=c11 -O2 -g -Wall -Wextra -Wpedantic -Werror -pg main.c rbtree.c -o "/tmp/lab1/bin/dictionary-prof"
+/tmp/lab1/data/1000.in: 1000 operations, seed 2026
+/tmp/lab1/data/10000.in: 10000 operations, seed 2026
+/tmp/lab1/data/100000.in: 100000 operations, seed 2026
+/tmp/lab1/data/1000000.in: 1000000 operations, seed 2026
+c5537aff03db610a3c3ac0295e52822502a7b204a9aa1fbd88a26e87592ee5d0  /tmp/lab1/data/1000.in
+cda3cc02003a48145169277a75af47943e4f1e7dac077c6dde9a3fb634248853  /tmp/lab1/data/10000.in
+f8cef46f60fa5eedc5947b4167ca7c46870e5763908c8e7f8cdf13bd5aff508c  /tmp/lab1/data/100000.in
+e2a3a6a43ae6e24e80661e234e8de3d3a2e7d7152eb1ddc451930391e01e4698  /tmp/lab1/data/1000000.in
+Distinct keys in the first 500000 operations: 500000
+Tree invariants OK after 20000 operations; sizeof(Node) = 296
+Tree invariants OK after 20000 operations; sizeof(Node) = 40
+/tmp/lab1/bin/original: 62 boundary and file operations OK
+/tmp/lab1/bin/original-contest: 62 boundary and file operations OK
+/tmp/lab1/bin/dictionary: 62 boundary and file operations OK
+/tmp/lab1/bin/contest: 62 boundary and file operations OK
+/tmp/lab1/bin/original: 1000 Python reference answers match
+/tmp/lab1/bin/original-contest: 1000 Python reference answers match
+/tmp/lab1/bin/dictionary: 1000 Python reference answers match
+/tmp/lab1/bin/contest: 1000 Python reference answers match
+/tmp/lab1/bin/original: 10000 Python reference answers match
+/tmp/lab1/bin/original-contest: 10000 Python reference answers match
+/tmp/lab1/bin/dictionary: 10000 Python reference answers match
+/tmp/lab1/bin/contest: 10000 Python reference answers match
+/tmp/lab1/bin/original: 100000 Python reference answers match
+/tmp/lab1/bin/original-contest: 100000 Python reference answers match
+/tmp/lab1/bin/dictionary: 100000 Python reference answers match
+/tmp/lab1/bin/contest: 100000 Python reference answers match
+/tmp/lab1/bin/original: 1000000 Python reference answers match
+/tmp/lab1/bin/original-contest: 1000000 Python reference answers match
+/tmp/lab1/bin/dictionary: 1000000 Python reference answers match
+/tmp/lab1/bin/contest: 1000000 Python reference answers match
+OK
+Exist
+OK: 42
+OK
+OK
+NoSuchWord
+OK
+OK: 42
+2026-11-27 23:21:34 MSK

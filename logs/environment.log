@@ -1,0 +1,11 @@
+2026-11-27 23:19:33 MSK
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+      Model Name: MacBook Air
+      Model Identifier: Mac16,13
+      Chip: Apple M4
+      Total Number of Cores: 10 (4 Performance and 6 Efficiency)
+      Memory: 24 GB
+Docker Engine 29.9.2, arch=aarch64, CPUs=10, RAM=8319504384 bytes
+Image linux/arm64 sha256:33a55af1b690095831af345c99195a7dd469138e6a44072fc9cb102afca79be9

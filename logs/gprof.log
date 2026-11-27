@@ -1,0 +1,133 @@
+2026-11-27 23:21:45 MSK
+
+1000 operations, original
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+ no time accumulated
+
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  Ts/call  Ts/call  name    
+  0.00      0.00     0.00     5030     0.00     0.00  balance
+  0.00      0.00     0.00     1006     0.00     0.00  lower
+  0.00      0.00     0.00      620     0.00     0.00  add
+  0.00      0.00     0.00      620     0.00     0.00  insert
+  0.00      0.00     0.00      380     0.00     0.00  search
+  0.00      0.00     0.00      106     0.00     0.00  erase
+  0.00      0.00     0.00      106     0.00     0.00  removeKey
+  0.00      0.00     0.00        1     0.00     0.00  clear
+
+1000 operations, dictionary
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+ no time accumulated
+
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  Ts/call  Ts/call  name    
+  0.00      0.00     0.00     5030     0.00     0.00  balance
+  0.00      0.00     0.00     1006     0.00     0.00  lower
+  0.00      0.00     0.00      620     0.00     0.00  add
+  0.00      0.00     0.00      620     0.00     0.00  insert
+  0.00      0.00     0.00      263     0.00     0.00  search
+  0.00      0.00     0.00      117     0.00     0.00  removeKey
+  0.00      0.00     0.00      106     0.00     0.00  erase
+  0.00      0.00     0.00        1     0.00     0.00  clear
+
+10000 operations, original
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+ no time accumulated
+
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  Ts/call  Ts/call  name    
+  0.00      0.00     0.00    74087     0.00     0.00  balance
+  0.00      0.00     0.00    10006     0.00     0.00  lower
+  0.00      0.00     0.00     6268     0.00     0.00  add
+  0.00      0.00     0.00     6268     0.00     0.00  insert
+  0.00      0.00     0.00     3732     0.00     0.00  search
+  0.00      0.00     0.00     1135     0.00     0.00  erase
+  0.00      0.00     0.00     1135     0.00     0.00  removeKey
+  0.00      0.00     0.00        1     0.00     0.00  clear
+
+10000 operations, dictionary
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+ no time accumulated
+
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  Ts/call  Ts/call  name    
+  0.00      0.00     0.00    74087     0.00     0.00  balance
+  0.00      0.00     0.00    10006     0.00     0.00  lower
+  0.00      0.00     0.00     6268     0.00     0.00  add
+  0.00      0.00     0.00     6268     0.00     0.00  insert
+  0.00      0.00     0.00     2460     0.00     0.00  search
+  0.00      0.00     0.00     1272     0.00     0.00  removeKey
+  0.00      0.00     0.00     1135     0.00     0.00  erase
+  0.00      0.00     0.00        1     0.00     0.00  clear
+
+100000 operations, original
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ns/call  ns/call  name    
+ 50.00      0.01     0.01    62586   159.78   159.78  insert
+ 50.00      0.02     0.01                             _init
+  0.00      0.02     0.00   962475     0.00     0.00  balance
+  0.00      0.02     0.00   100006     0.00     0.00  lower
+  0.00      0.02     0.00    62586     0.00   159.78  add
+  0.00      0.02     0.00    37414     0.00     0.00  search
+  0.00      0.02     0.00    11046     0.00     0.00  erase
+  0.00      0.02     0.00    11046     0.00     0.00  removeKey
+  0.00      0.02     0.00        1     0.00     0.00  clear
+
+100000 operations, dictionary
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ns/call  ns/call  name    
+100.00      0.01     0.01   100006    99.99    99.99  lower
+  0.00      0.01     0.00   962475     0.00     0.00  balance
+  0.00      0.01     0.00    62586     0.00     0.00  add
+  0.00      0.01     0.00    62586     0.00     0.00  insert
+  0.00      0.01     0.00    25105     0.00     0.00  search
+  0.00      0.01     0.00    12309     0.00     0.00  removeKey
+  0.00      0.01     0.00    11046     0.00     0.00  erase
+  0.00      0.01     0.00        1     0.00   599.96  clear
+
+1000000 operations, original
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ns/call  ns/call  name    
+ 64.81      0.35     0.35   625211   559.81   667.02  insert
+ 16.67      0.44     0.09 11837738     7.60     7.60  balance
+  7.41      0.48     0.04   110920   360.62   524.96  erase
+  5.56      0.51     0.03   374789    80.05    80.05  search
+  3.70      0.53     0.02  1000006    20.00    20.00  lower
+  1.85      0.54     0.01                             _init
+  0.00      0.54     0.00   625211     0.00   673.26  add
+  0.00      0.54     0.00   110920     0.00   532.57  removeKey
+  0.00      0.54     0.00        1     0.00   120.00  clear
+
+1000000 operations, dictionary
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ns/call  ns/call  name    
+ 72.22      0.26     0.26   625211   415.86   439.68  insert
+  5.56      0.28     0.02 11837738     1.69     1.69  balance
+  5.56      0.30     0.02  1000006    20.00    20.00  lower
+  5.56      0.32     0.02   250807    79.74    79.74  search
+  5.56      0.34     0.02   110920   180.31   216.83  erase
+  5.56      0.36     0.02                             _init
+  0.00      0.36     0.00   625211     0.00   441.07  add
+  0.00      0.36     0.00   123982     0.00   195.50  removeKey
+  0.00      0.36     0.00        1     0.00   120.00  clear
+2026-11-27 23:21:47 MSK
